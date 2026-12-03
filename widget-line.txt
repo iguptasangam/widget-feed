@@ -1,3 +1,1 @@
-Auto-refresh works on its own.
-The widget runs itself now.
-Lights out by 4, rest well.
+Sangam, the Xcode widget is in tomorrow's reminders. Now sleep, it's past midnight.
