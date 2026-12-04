@@ -1,2 +1,2 @@
-[fact] Wittgenstein drafted the Tractatus in WWI
-[tip] Constraints spark ideas: try 3 colours
+Wittgenstein {book} drafted the **Tractatus** in a WWI trench
+Limits spark ideas {idea} so try **just 3 colours**

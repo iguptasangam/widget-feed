@@ -1,3 +1,3 @@
-[money] Spent ₹15.3k of ₹25k this month
-[tip] Keep under ₹345 a day till Dec 31
-[next] Biggest: rent ₹5,500 on Dec 3
+Spent **₹15.3k** {rupee} of your ₹25k this month
+Keep it under **₹345 a day** {time} till Dec 31
+Biggest so far was **rent** {home} at ₹5,500
